@@ -1,0 +1,25 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.8.0",
+  "matplotlib": "3.10.8",
+  "seed": 42,
+  "veri_boyutu": [
+    45211,
+    17
+  ],
+  "girdi_boyutu": 50,
+  "train_val_test": [
+    31647,
+    6782,
+    6782
+  ],
+  "secilen_model": "RF",
+  "secim_olcutu": "validation F1",
+  "KNN": {
+    "k": 15,
+    "weights": "distance",
+    "metric": "euclidean"
+  }
+}
